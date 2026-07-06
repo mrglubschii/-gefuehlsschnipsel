@@ -1262,7 +1262,9 @@ body.nacht .schnipsel {
   .projekt-navigation {
     bottom: 0.75rem;
     left: 0.75rem;
-    max-width: calc(100vw - 7rem);
+    right: 0.75rem;
+    flex-wrap: wrap;
+    max-width: none;
     gap: 0.35rem;
   }
 
@@ -1272,11 +1274,10 @@ body.nacht .schnipsel {
   }
 
   .hilfe-knopf {
-    bottom: 0.75rem;
+    bottom: 3.75rem;
     right: 0.75rem;
-    max-width: calc(50vw - 1rem);
+    max-width: calc(100vw - 1.5rem);
   }
-}
 
 /* Eigene Seite: Feedback und Kontakt */
 .feedback-seite {
