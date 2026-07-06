@@ -1678,8 +1678,9 @@ body.nacht .schnipsel {
 
 @media (max-width: 390px) {
   .projekt-navigation {
-    max-width: calc(100vw - 6.3rem);
+    max-width: none;
   }
+}
 
   .projekt-link {
     padding-inline: 0.6rem;
