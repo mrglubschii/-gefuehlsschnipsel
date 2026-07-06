@@ -1,0 +1,20 @@
+export default function ProjektNavigation({ aktiv = null }) {
+  const basis = window.location.pathname
+
+  return (
+    <nav className="projekt-navigation" aria-label="weitere seiten">
+      <a className={`projekt-link${aktiv === 'ueber' ? ' projekt-link--aktiv' : ''}`} href={`${basis}?seite=ueber`}>
+        über das projekt
+      </a>
+      <a className={`projekt-link${aktiv === 'regeln' ? ' projekt-link--aktiv' : ''}`} href={`${basis}?seite=regeln`}>
+        regeln
+      </a>
+      <a className={`projekt-link${aktiv === 'datenschutz' ? ' projekt-link--aktiv' : ''}`} href={`${basis}?seite=datenschutz`}>
+        datenschutz
+      </a>
+      <a className={`projekt-link${aktiv === 'feedback' ? ' projekt-link--aktiv' : ''}`} href={`${basis}?seite=feedback`}>
+        feedback
+      </a>
+    </nav>
+  )
+}
