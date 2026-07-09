@@ -192,22 +192,10 @@ export default function FeedbackSeite() {
                 </p>
 
                 <div className="feedback-sozial">
-                  <a
-                    href="https://www.threads.com/@lca.lsnr"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <span>Threads</span>
-                    <strong>@lca.lsnr</strong>
-                  </a>
-                  <a
-                    href="https://www.instagram.com/lca.lsnr/"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <span>Instagram</span>
-                    <strong>@lca.lsnr</strong>
-                  </a>
+                  <div>
+                    <span>Discord</span>
+                    <strong>mrglubschii25</strong>
+                  </div>
                 </div>
               </section>
 
