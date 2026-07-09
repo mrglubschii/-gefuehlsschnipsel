@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import HilfeLeiste from './HilfeLeiste'
 import ProjektNavigation from './ProjektNavigation'
+import './App.css'
 
 const FEEDBACK_ARTEN = [
   { wert: 'allgemein', label: 'allgemein' },
