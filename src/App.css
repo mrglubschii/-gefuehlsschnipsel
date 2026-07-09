@@ -1278,6 +1278,7 @@ body.nacht .schnipsel {
     right: 0.75rem;
     max-width: calc(100vw - 1.5rem);
   }
+}
 
 /* Eigene Seite: Feedback und Kontakt */
 .feedback-seite {
