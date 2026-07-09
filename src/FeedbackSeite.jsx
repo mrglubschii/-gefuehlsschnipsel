@@ -183,14 +183,13 @@ export default function FeedbackSeite() {
 
             <aside className="feedback-seitenleiste">
               <section className="feedback-kontaktkarte">
-                <span className="ueber-nummer">soziale medien</span>
+                <span className="ueber-nummer">direkter kontakt</span>
                 <h2>direkt schreiben</h2>
                 <p>
-                  Du kannst mich auch über meine Profile erreichen. Dort ist deine
+                  Du kannst mich auch direkt auf Discord erreichen. Dort ist deine
                   Nachricht natürlich nicht anonym und unterliegt den Regeln der
-                  jeweiligen Plattform.
+                  Plattform.
                 </p>
-
                 <div className="feedback-sozial">
                   <div>
                     <span>Discord</span>

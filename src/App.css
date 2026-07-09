@@ -1559,7 +1559,7 @@ body.nacht .schnipsel {
   margin-top: 1.35rem;
 }
 
-.feedback-sozial a {
+.feedback-sozial > div {
   min-height: 58px;
   display: flex;
   flex-direction: column;
