@@ -1681,7 +1681,6 @@ body.nacht .schnipsel {
   .projekt-navigation {
     max-width: none;
   }
-}
 
   .projekt-link {
     padding-inline: 0.6rem;
@@ -1692,14 +1691,6 @@ body.nacht .schnipsel {
   .feedback-art {
     flex: 1 1 calc(50% - 0.5rem);
   }
-}
-
-.intro-verweise {
-  margin: 1.5rem 0 0;
-  font-family: var(--schrift-ui);
-  font-size: 0.6875rem;
-  letter-spacing: 0.03em;
-  color: rgba(190, 175, 150, 0.5);
 }
 
 .intro-verweise {
