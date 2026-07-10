@@ -80,8 +80,9 @@ export default function DatenschutzSeite() {
               <p className="ueber-text">
                 Zum Schutz vor Spam wird beim Absenden kurz deine IP-Adresse
                 verarbeitet, um kurz aufeinanderfolgende Einträge zu begrenzen. Sie
-                wird nicht am Schnipsel angezeigt und nicht mit deinem Text
-                veröffentlicht.
+                wird dabei nicht gespeichert, sondern sofort in einen anonymen
+                Prüfwert umgewandelt, aus dem sich deine Adresse nicht zurückrechnen
+                lässt. Auch ich kann sie nicht sehen.
               </p>
             </section>
           </div>
@@ -93,8 +94,9 @@ export default function DatenschutzSeite() {
               Wenn du eine Kerze anzündest oder einen Schnipsel meldest, merkt sich
               das nur dein eigener Browser lokal, damit du dasselbe nicht doppelt
               tust. Diese Information verlässt dein Gerät nicht als personenbezogenes
-              Merkmal. Beim Melden wird, wie beim Schreiben, kurz die IP-Adresse zur
-              Spam-Begrenzung verarbeitet.
+              Merkmal. Beim Melden und beim Senden von Feedback wird, wie beim
+              Schreiben, die IP-Adresse ausschließlich als anonymer Prüfwert zur
+              Spam-Begrenzung verwendet und nicht im Klartext gespeichert.
             </p>
             <p className="ueber-text">
               Wenn du die Feedback-Seite nutzt, werden die gewählte Kategorie, deine
@@ -137,6 +139,8 @@ export default function DatenschutzSeite() {
               dir das Willkommensfenster nicht bei jedem Besuch erneut zu zeigen oder
               um Kerzen und Meldungen nicht doppelt zu zählen. Auch die Schriftart
               wird lokal ausgeliefert, es besteht dafür keine Verbindung zu Dritten.
+              In der Datenbank dieses Projekts ist keine einzige IP-Adresse im
+              Klartext gespeichert.
             </p>
           </section>
 
