@@ -15,20 +15,30 @@ function antwort(body: Record<string, unknown>, status = 200) {
   })
 }
 
+async function ipHash(req: Request): Promise<string> {
+  const roheIp =
+    req.headers.get('cf-connecting-ip') ??
+    req.headers.get('x-forwarded-for')?.split(',').pop()?.trim() ??
+    'unbekannt'
+
+  const salt = Deno.env.get('IP_SALT') ?? ''
+  const daten = new TextEncoder().encode(salt + roheIp)
+  const hashBuffer = await crypto.subtle.digest('SHA-256', daten)
+  return Array.from(new Uint8Array(hashBuffer))
+    .map(b => b.toString(16).padStart(2, '0'))
+    .join('')
+}
+
 Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') {
     return new Response('ok', { headers: corsHeaders })
   }
-
   if (req.method !== 'POST') {
     return antwort({ error: 'methode nicht erlaubt' }, 405)
   }
 
   try {
-    const ip =
-      req.headers.get('cf-connecting-ip') ??
-      req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ??
-      'unbekannt'
+    const ip = await ipHash(req)
 
     const supabase = createClient(
       Deno.env.get('SUPABASE_URL') ?? '',
