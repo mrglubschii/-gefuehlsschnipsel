@@ -191,19 +191,19 @@ export default function FeedbackSeite() {
                   Plattform.
                 </p>
                 <div className="feedback-sozial">
-                  <div>
+                  <a className="feedback-sozial-kachel" href="mailto:gefuehlsschnipsel@tutanota.de">
                     <span>E-Mail</span>
-                    <a href="mailto:gefuehlsschnipsel@tutanota.de"><strong>gefuehlsschnipsel@tutanota.de</strong></a>
-                  </div>
-                  <div>
+                    <strong>gefuehlsschnipsel@tutanota.de</strong>
+                  </a>
+                  <a className="feedback-sozial-kachel" href="https://instagram.com/lca.lsnr" target="_blank" rel="noopener noreferrer">
                     <span>Instagram</span>
-                    <a href="https://instagram.com/lca.lsnr" target="_blank" rel="noopener noreferrer"><strong>@lca.lsnr</strong></a>
-                  </div>
-                  <div>
+                    <strong>@lca.lsnr</strong>
+                  </a>
+                  <a className="feedback-sozial-kachel" href="https://threads.com/@lca.lsnr" target="_blank" rel="noopener noreferrer">
                     <span>Threads</span>
-                    <a href="https://threads.com/@lca.lsnr" target="_blank" rel="noopener noreferrer"><strong>@lca.lsnr</strong></a>
-                  </div>
-                  <div>
+                    <strong>@lca.lsnr</strong>
+                  </a>
+                  <div className="feedback-sozial-kachel">
                     <span>Discord</span>
                     <strong>mrglubschii25</strong>
                   </div>
