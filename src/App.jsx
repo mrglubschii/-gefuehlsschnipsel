@@ -9,6 +9,7 @@ import FeedbackSeite from './FeedbackSeite'
 import ProjektNavigation from './ProjektNavigation'
 import RegelnSeite from './RegelnSeite'
 import DatenschutzSeite from './DatenschutzSeite'
+import ImpressumSeite from './ImpressumSeite'
 
 const supabase = createClient(
   import.meta.env.VITE_SUPABASE_URL,
@@ -162,7 +163,8 @@ export default function App() {
   const istFeedbackSeite = params.get('seite') === 'feedback'
   const istRegelnSeite = params.get('seite') === 'regeln'
   const istDatenschutzSeite = params.get('seite') === 'datenschutz'
-  const istStatischeSeite = istUeberSeite || istRegelnSeite || istDatenschutzSeite || istFeedbackSeite
+  const istImpressumSeite = params.get('seite') === 'impressum'
+  const istStatischeSeite = istUeberSeite || istRegelnSeite || istDatenschutzSeite || istImpressumSeite || istFeedbackSeite
   
 
   function lokaleZustaendeAktualisieren(daten) {
@@ -468,6 +470,10 @@ export default function App() {
 
   if (istDatenschutzSeite) {
     return <DatenschutzSeite />
+  }
+
+  if (istImpressumSeite) {
+    return <ImpressumSeite />
   }
 
   if (istEinzelansicht) {

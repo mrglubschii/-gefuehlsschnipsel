@@ -1139,6 +1139,15 @@ body.nacht .schnipsel {
 .ueber-text + .ueber-text {
   margin-top: 1rem;
 }
+.ueber-text a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-color: rgba(40, 40, 32, 0.35);
+}
+.ueber-text a:hover {
+  text-decoration-color: rgba(40, 40, 32, 0.7);
+}
 
 .ueber-hinweis {
   max-width: 700px;
@@ -1590,6 +1599,14 @@ body.nacht .schnipsel {
   font-family: var(--schrift-schnipsel);
   font-size: 1.08rem;
   font-weight: 400;
+}
+.feedback-sozial a {
+  color: var(--papier-text);
+  text-decoration: none;
+}
+.feedback-sozial a:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .feedback-hinweis {

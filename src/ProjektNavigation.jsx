@@ -12,6 +12,9 @@ export default function ProjektNavigation({ aktiv = null }) {
       <a className={`projekt-link${aktiv === 'datenschutz' ? ' projekt-link--aktiv' : ''}`} href={`${basis}?seite=datenschutz`}>
         datenschutz
       </a>
+      <a className={`projekt-link${aktiv === 'impressum' ? ' projekt-link--aktiv' : ''}`} href={`${basis}?seite=impressum`}>
+        impressum
+      </a>
       <a className={`projekt-link${aktiv === 'feedback' ? ' projekt-link--aktiv' : ''}`} href={`${basis}?seite=feedback`}>
         feedback
       </a>

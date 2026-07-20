@@ -186,11 +186,23 @@ export default function FeedbackSeite() {
                 <span className="ueber-nummer">direkter kontakt</span>
                 <h2>direkt schreiben</h2>
                 <p>
-                  Du kannst mich auch direkt auf Discord erreichen. Dort ist deine
-                  Nachricht natürlich nicht anonym und unterliegt den Regeln der
+                  Du kannst mich auch direkt erreichen. Dort ist deine Nachricht
+                  natürlich nicht anonym und unterliegt den Regeln der jeweiligen
                   Plattform.
                 </p>
                 <div className="feedback-sozial">
+                  <div>
+                    <span>E-Mail</span>
+                    <a href="mailto:gefuehlsschnipsel@tutanota.de"><strong>gefuehlsschnipsel@tutanota.de</strong></a>
+                  </div>
+                  <div>
+                    <span>Instagram</span>
+                    <a href="https://instagram.com/lca.lsnr" target="_blank" rel="noopener noreferrer"><strong>@lca.lsnr</strong></a>
+                  </div>
+                  <div>
+                    <span>Threads</span>
+                    <a href="https://threads.com/@lca.lsnr" target="_blank" rel="noopener noreferrer"><strong>@lca.lsnr</strong></a>
+                  </div>
                   <div>
                     <span>Discord</span>
                     <strong>mrglubschii25</strong>
