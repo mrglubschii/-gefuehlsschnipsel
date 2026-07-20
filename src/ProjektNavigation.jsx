@@ -18,6 +18,9 @@ export default function ProjektNavigation({ aktiv = null }) {
       <a className={`projekt-link${aktiv === 'feedback' ? ' projekt-link--aktiv' : ''}`} href={`${basis}?seite=feedback`}>
         feedback
       </a>
+      <a className="projekt-link projekt-link--partner" href="https://seelen.app" target="_blank" rel="noopener noreferrer">
+        seelen.app ↗
+      </a>
     </nav>
   )
 }

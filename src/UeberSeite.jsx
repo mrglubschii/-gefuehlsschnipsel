@@ -40,6 +40,38 @@ export default function UeberSeite() {
             </p>
           </section>
 
+          <a
+            className="partner-karte"
+            href="https://seelen.app"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div className="partner-kopf">
+              <span className="partner-siegel" aria-hidden="true">🤝</span>
+              <span>
+                <span className="partner-titel">ein befreundetes projekt</span>
+                <span className="partner-marke">seelen.app</span>
+              </span>
+            </div>
+            <p>
+              Gefühlsschnipsel steht nicht ganz allein. seelen.app ist eine kleine
+              Sammlung kostenloser, werbefreier Werkzeuge rund um die seelische
+              Gesundheit, von Atemübungen für Momente der Überforderung über
+              Impulse zur Selbstfürsorge bis zu Begleitern für schwere Tage.
+            </p>
+            <p>
+              Wir verfolgen dieselbe Idee, jeder mit seinem eigenen Projekt, und
+              unterstützen uns gegenseitig, statt nebeneinanderher zu arbeiten. Es
+              geht nicht um Reichweite oder Geld, sondern darum, dass Menschen
+              Orte und Mittel haben, die ihnen guttun. Zwei davon sind besser als
+              einer.
+            </p>
+            <span className="partner-fuss">
+              seelen.app besuchen
+              <span className="partner-pfeil" aria-hidden="true">→</span>
+            </span>
+          </a>
+
           <div className="ueber-raster">
             <section className="ueber-zettel">
               <span className="ueber-nummer">01</span>
@@ -133,6 +165,14 @@ export default function UeberSeite() {
               genügen, was du fühlst.
             </p>
             <a href={startseite}>einen schnipsel hinterlassen</a>
+            <a
+              className="ueber-abschluss-partner"
+              href="https://seelen.app"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              seelen.app besuchen →
+            </a>
           </footer>
         </div>
       </main>

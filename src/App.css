@@ -1568,7 +1568,7 @@ body.nacht .schnipsel {
   margin-top: 1.35rem;
 }
 
-.feedback-sozial > div {
+.feedback-sozial-kachel {
   min-height: 58px;
   display: flex;
   flex-direction: column;
@@ -1581,7 +1581,11 @@ body.nacht .schnipsel {
   transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
 }
 
-.feedback-sozial a:hover {
+a.feedback-sozial-kachel {
+  cursor: pointer;
+}
+
+a.feedback-sozial-kachel:hover {
   border-color: rgba(40, 40, 32, 0.38);
   background: rgba(255, 255, 255, 0.38);
   transform: translateY(-1px);
@@ -1599,14 +1603,6 @@ body.nacht .schnipsel {
   font-family: var(--schrift-schnipsel);
   font-size: 1.08rem;
   font-weight: 400;
-}
-.feedback-sozial a {
-  color: var(--papier-text);
-  text-decoration: none;
-}
-.feedback-sozial a:hover strong {
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 .feedback-hinweis {
@@ -1741,4 +1737,127 @@ body.nacht .schnipsel {
 .intro-trenner {
   margin: 0 0.6rem;
   color: rgba(190, 175, 150, 0.35);
+}
+/* Partnerkarte: zitiert seelen.apps Designsprache (grüner Akzent, Schwebe-Hover,
+   Pfeil), übersetzt in den dunklen Papier-Look dieser Seite. */
+.partner-karte {
+  --partner-gruen: #1f9d54;
+  --partner-gruen-tief: #16713c;
+  position: relative;
+  display: block;
+  margin-top: 1.4rem;
+  padding: 1.9rem 2.15rem 1.75rem;
+  overflow: hidden;
+  border-radius: 12px;
+  background:
+    linear-gradient(158deg, var(--papier) 58%, rgba(31, 157, 84, 0.12)),
+    var(--papier);
+  box-shadow: 0 6px 30px rgba(0,0,0,0.30), 0 1px 5px rgba(0,0,0,0.12);
+  text-decoration: none;
+  color: var(--papier-text);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.partner-karte::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--partner-gruen) 60%, rgba(31, 157, 84, 0.25));
+}
+.partner-karte:hover,
+.partner-karte:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.34), 0 2px 8px rgba(0,0,0,0.14);
+}
+.partner-kopf {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+}
+.partner-siegel {
+  display: grid;
+  place-items: center;
+  width: 2.7rem;
+  height: 2.7rem;
+  flex: 0 0 auto;
+  border-radius: 10px;
+  background: rgba(31, 157, 84, 0.20);
+  font-size: 1.4rem;
+}
+.partner-titel {
+  font-family: var(--schrift-schnipsel);
+  font-size: 1.3rem;
+  line-height: 1.1;
+  color: var(--papier-text);
+}
+.partner-marke {
+  display: block;
+  margin-top: 0.15rem;
+  font-family: var(--schrift-ui);
+  font-size: 0.73rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--partner-gruen-tief);
+  font-weight: 800;
+}
+.partner-karte p {
+  margin: 0 0 0.85rem;
+  font-family: var(--schrift-schnipsel);
+  font-size: 1.03rem;
+  line-height: 1.8;
+  color: rgba(40, 40, 32, 0.82);
+}
+.partner-karte p:last-of-type {
+  margin-bottom: 0;
+}
+.partner-fuss {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 1.35rem;
+  padding: 0.6rem 1.05rem;
+  border-radius: 999px;
+  background: var(--partner-gruen);
+  font-family: var(--schrift-ui);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #ffffff;
+  transition: background 0.2s ease;
+}
+.partner-karte:hover .partner-fuss {
+  background: var(--partner-gruen-tief);
+}
+.partner-pfeil {
+  display: inline-grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 999px;
+  transition: transform 0.2s ease;
+}
+.partner-karte:hover .partner-pfeil {
+  transform: translateX(3px);
+}
+
+.ueber-abschluss a.ueber-abschluss-partner {
+  margin-left: 1.4rem;
+  border-bottom-color: rgba(31, 157, 84, 0.55);
+  color: #2fbf6c;
+  font-weight: 700;
+}
+.ueber-abschluss a.ueber-abschluss-partner:hover {
+  color: #46d883;
+  border-bottom-color: rgba(70, 216, 131, 0.8);
+}
+
+.projekt-link.projekt-link--partner {
+  border-color: rgba(31, 157, 84, 0.5);
+  color: #46d883;
+}
+.projekt-link.projekt-link--partner:hover {
+  border-color: rgba(70, 216, 131, 0.85);
+  color: #6ee89f;
+  background: rgba(31, 157, 84, 0.12);
 }
